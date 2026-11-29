@@ -163,6 +163,7 @@ Values missing from a result are unknown, not zero.
 
 ## Related
 
+- [aso-skills](https://github.com/apppage-net/aso-skills): 20 ASO and app launch skills for Claude Code, Codex, Cursor and Gemini CLI that run on this server (`npx skills add apppage-net/aso-skills`)
 - [app-ads-txt-validator](https://github.com/apppage-net/app-ads-txt-validator): CLI and GitHub Action that checks app-ads.txt the way ad networks do
 - [Free tools for app developers](https://apppage.net/tools): ASO audit, keyword rank checker, privacy policy generator, app-ads.txt checker, icon and screenshot generators
 
