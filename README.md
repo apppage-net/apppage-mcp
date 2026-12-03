@@ -11,6 +11,7 @@ more.
   [API key](https://apppage.net/panel/api-keys) raises it to 1000.
 - **Claude plugin:** [AppPage.net in the Claude directory](https://claude.ai/directory/apppage-net),
   one click to add
+- **ChatGPT plugin:** [AppPage.net in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afc829ae1a8819198b8ce5f13504ddc), one click to connect
 - **Registry:** [`net.apppage/app-data`](https://registry.modelcontextprotocol.io/v0/servers?search=net.apppage)
   on the official MCP Registry
 - **Glama:** [AppPage.net on Glama](https://glama.ai/mcp/connectors/net.apppage/app-data)
@@ -45,7 +46,14 @@ If you'd rather not use the directory listing: Settings → Connectors →
 AppPage.net and choose whether Claude may change your sites. For app data
 only, without an account, use `https://apppage.net/mcp`.
 
-### ChatGPT
+### ChatGPT plugin
+
+AppPage.net is a ChatGPT plugin:
+**[AppPage.net in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afc829ae1a8819198b8ce5f13504ddc)**.
+Click **Connect**, sign in to AppPage.net and choose on the consent page whether
+ChatGPT may change your sites.
+
+### ChatGPT custom connector (developer mode)
 
 In connector settings (developer mode), create a connector with
 `https://apppage.net/mcp/account` and choose **OAuth** as the authentication.
